@@ -21,6 +21,6 @@
 
 ## Используемые инструменты
 
-- Windows [версия]
-- eM Client [версия]
+- Windows 11 Pro
+- eM Client 10.4.5606 (58d51c0)
 - Git 2.56.1 (Git Bash)
